@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=OpenVPN Client
+GenericName=VPN Client
+Comment=Graphical OpenVPN client for Linux
+Exec=python3 /opt/ovpn-gui/ovpn_gui.py
+Icon=network-vpn
+Terminal=false
+Type=Application
+Categories=Network;System;
+Keywords=vpn;openvpn;tunnel;network;
+StartupNotify=true
